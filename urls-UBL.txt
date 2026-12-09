@@ -96,6 +96,7 @@
 *://*.amnafzar.com/*
 *://*.amorlogis.com/*
 *://*.amsterdamtradebank.com/*
+*://*.amstrad-maritime.com/*
 *://*.analogtechnology.net/*
 *://*.ankaport-tr.com/*
 *://*.ankb.ru/*
@@ -109,6 +110,7 @@
 *://*.aquanika.com/*
 *://*.aquanikacompany.ru/*
 *://*.arabisc-haram.com/*
+*://*.aradas.gr/*
 *://*.arcasdenoe.com/*
 *://*.archconsulting.com.lb/*
 *://*.arenasdeloreto.com/*
@@ -1316,6 +1318,7 @@
 *://*.wmprwanda.rw/*
 *://*.wordpress.com/*
 *://*.wscb.ru/*
+*://*.xeesite.in/*
 *://*.xiaolipharma.com/*
 *://*.xinbi.com/*
 *://*.xiunashangmao.com/*
@@ -1350,6 +1353,7 @@
 *://*.zhongsheng-magnet.com/*
 *://*.zigamacss.rw/*
 *://*.zik.ru/*
+*://*.zingershipping-fz.com/*
 *://*.zjwonder.com/*
 *://*.zmat.com/*
 *://*.zr-group.net/*

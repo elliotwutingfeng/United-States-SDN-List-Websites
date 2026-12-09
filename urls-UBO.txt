@@ -622,6 +622,7 @@
 ||www.aminib.com^$all
 ||www.amnafzar.com^$all
 ||www.amsterdamtradebank.com^$all
+||www.amstrad-maritime.com^$all
 ||www.analogtechnology.net^$all
 ||www.ankaport-tr.com^$all
 ||www.ankb.ru^$all
@@ -631,6 +632,7 @@
 ||www.aqsatv.ps^$all
 ||www.aquanika.com^$all
 ||www.arabisc-haram.com^$all
+||www.aradas.gr^$all
 ||www.arcasdenoe.com^$all
 ||www.archconsulting.com.lb^$all
 ||www.arenasdeloreto.com^$all
@@ -1389,6 +1391,7 @@
 ||www.whc.or.id^$all
 ||www.wmprwanda.rw^$all
 ||www.wscb.ru^$all
+||www.xeesite.in^$all
 ||www.xiaolipharma.com^$all
 ||www.xr-shipping.com^$all
 ||www.yazdrollingmill.com^$all
@@ -1412,6 +1415,7 @@
 ||www.zenships.com^$all
 ||www.zest-leasing.ru^$all
 ||www.zhongsheng-magnet.com^$all
+||www.zingershipping-fz.com^$all
 ||www.zjwonder.com^$all
 ||www.zrenergy.com^$all
 ||www.zvezda.spb.ru^$all
