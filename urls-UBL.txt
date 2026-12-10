@@ -237,6 +237,7 @@
 *://*.ccb.ru/*
 *://*.ccic.com.sg/*
 *://*.ccicsg.com/*
+*://*.cctiosam.com/*
 *://*.cdmcentite.com/*
 *://*.cdredos.site/*
 *://*.cecchem.com/*
@@ -283,6 +284,7 @@
 *://*.csc-sb.hr/*
 *://*.ctexlb.com/*
 *://*.ctr-co.com/*
+*://*.custodiarevenue.com/*
 *://*.cyberpolice.ir/*
 *://*.cytrox.com/*
 *://*.daa.computer/*
@@ -453,6 +455,7 @@
 *://*.golfrate.com/*
 *://*.golfrateangola.com/*
 *://*.gomei.com.hk/*
+*://*.gorillacrown.com/*
 *://*.gosbank.su/*
 *://*.gov.ru/*
 *://*.gpbame.com/*

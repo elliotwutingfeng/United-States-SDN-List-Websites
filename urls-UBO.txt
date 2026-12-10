@@ -726,6 +726,7 @@
 ||www.ccb.ru^$all
 ||www.ccic.com.sg^$all
 ||www.ccicsg.com^$all
+||www.cctiosam.com^$all
 ||www.cecchem.com^$all
 ||www.ceiec.com^$all
 ||www.cetelem.ru^$all
@@ -751,6 +752,7 @@
 ||www.cryogenmash.ru^$all
 ||www.csc-sb.hr^$all
 ||www.ctexlb.com^$all
+||www.custodiarevenue.com^$all
 ||www.cyberpolice.ir^$all
 ||www.cytrox.com^$all
 ||www.daltrd.com^$all
@@ -840,6 +842,7 @@
 ||www.goldenrc.com^$all
 ||www.goldenstar-co.com^$all
 ||www.golfrateangola.com^$all
+||www.gorillacrown.com^$all
 ||www.gosbank.su^$all
 ||www.gpbfs.com.cy^$all
 ||www.gpetroc.ir^$all
