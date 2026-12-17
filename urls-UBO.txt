@@ -699,6 +699,7 @@
 ||www.bodylab.company^$all
 ||www.bosaco.ir^$all
 ||www.bosacoir.com^$all
+||www.bowepartners.com^$all
 ||www.boylechem.com^$all
 ||www.bpciran.com^$all
 ||www.bpi.ir^$all
@@ -985,6 +986,7 @@
 ||www.kunlunholding.com^$all
 ||www.kupol.ru^$all
 ||www.kurganmash.ru^$all
+||www.kwpaving.com^$all
 ||www.lakeviewshipmanagement.in^$all
 ||www.lanta.ru^$all
 ||www.lapc.ir^$all

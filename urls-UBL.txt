@@ -203,6 +203,7 @@
 *://*.bookstarrtion.online/*
 *://*.bosaco.ir/*
 *://*.bosacoir.com/*
+*://*.bowepartners.com/*
 *://*.boylechem.com/*
 *://*.bpciran.com/*
 *://*.bpi.ir/*
@@ -645,6 +646,7 @@
 *://*.kunlunholding.com/*
 *://*.kupol.ru/*
 *://*.kurganmash.ru/*
+*://*.kwpaving.com/*
 *://*.ladairways.ir/*
 *://*.lakeviewshipmanagement.in/*
 *://*.lanta.ru/*
