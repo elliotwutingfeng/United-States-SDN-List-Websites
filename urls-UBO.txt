@@ -864,7 +864,6 @@
 ||www.hals-development.ru^$all
 ||www.hanhong-med.com^$all
 ||www.haokunny.com^$all
-||www.havanaintbank.co.uk^$all
 ||www.hdasco.com^$all
 ||www.hdsac.net^$all
 ||www.hebeicrovell.com^$all

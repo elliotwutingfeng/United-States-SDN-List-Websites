@@ -487,7 +487,6 @@
 *://*.hals-development.ru/*
 *://*.hanhong-med.com/*
 *://*.haokunny.com/*
-*://*.havanaintbank.co.uk/*
 *://*.hdasco.com/*
 *://*.hdsac.net/*
 *://*.hebeicrovell.com/*
